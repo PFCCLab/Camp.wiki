@@ -78,6 +78,8 @@
 - 导师在 pr 中填写周报评价，包括 comment 和 review，便于了解推进情况，必要时可为学员调整方向和计划
 - 学员在 pr 合入后，抽取关键信息，按格式回复周报 issue。这个相当于 pr 的摘要版，便于读者快速了解项目进展和关键信息。戳这里看 [Weekly Report issues Demo](https://github.com/PFCCLab/Camp/issues/3)
 
+详细的周报提交指南可参考：[周报提交指南](https://github.com/PFCCLab/Camp/issues/2)
+
 **评分标准**
 
 在中期答辩后，导师会针对学员的表现给出反馈和评价，分为四个等级：
