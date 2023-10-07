@@ -74,9 +74,9 @@
 
 周报是每一段时间工作的总结提炼，用于更好地反映过去两周的工作成果。提交周报的流程如下：
 
-- 学员在 camp 指定目录下提交 pr，pr 里面是详细的周报内容，戳这里看 **Demo**
+- 学员在 camp 指定目录下提交 pr，pr 里面是详细的周报内容，戳这里看 [Weekly Report PR Demo](https://github.com/PFCCLab/Camp/pull/1)
 - 导师在 pr 中填写周报评价，包括 comment 和 review，便于了解推进情况，必要时可为学员调整方向和计划
-- 学员在 pr 合入后，抽取关键信息，按格式回复周报 issue。这个相当于 pr 的摘要版，便于读者快速了解项目进展和关键信息。戳这里看 **Demo**
+- 学员在 pr 合入后，抽取关键信息，按格式回复周报 issue。这个相当于 pr 的摘要版，便于读者快速了解项目进展和关键信息。戳这里看 [Weekly Report issues Demo](https://github.com/PFCCLab/Camp/issues/3)
 
 **评分标准**
 
