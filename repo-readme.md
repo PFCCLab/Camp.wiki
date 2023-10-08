@@ -1,3 +1,6 @@
+> 已通过 PR https://github.com/PFCCLab/Camp/pull/8 将如下内容合入 README，下文内容废弃
+
+
 # 【PaddlePaddle Hackathon 5th】飞桨护航计划集训营周报 & 资料管理
 **[🚀 飞桨开源框架](https://github.com/PaddlePaddle/Paddle) | [🧰 飞桨开发套件](https://github.com/PaddlePaddle/PaddleOCR) | [⛵ 飞桨护航计划集训营](https://github.com/PaddlePaddle/Paddle/issues/57264)**
 
