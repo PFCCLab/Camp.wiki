@@ -65,9 +65,24 @@ Camp/
 
 如果你对于代码阅读并不熟悉，或许可以在这个repo里面获得灵感🔮：
 
-https://github.com/PaddlePaddle/community/tree/f8999413f232159869f7ec28256ed6a6c5838ad5/pfcc/paddle-code-reading
+🌟 往期代码串讲活动材料 ➡️ [飞桨源码读书会](https://github.com/PaddlePaddle/community/tree/master/pfcc/paddle-code-reading)
 
-🌟 往期代码串讲活动材料戳这里 ➡️ [飞桨源码读书会](https://github.com/PaddlePaddle/community/tree/master/pfcc/paddle-code-reading)
+### 代码串讲&技术分享会
+
+我们将在每周三举办一个技术分享会，欢迎大家前来分享or听取别人的心得和经验👏！在技术分享会上，你有机会与小伙伴交流自己沉淀的文档，也能够得到其他导师的指导和建议😊
+
+主讲的同学需填写下列表格参与报名，并及时上传当期的讲解材料 ⬇️
+
+| 时间 | 分享主题 | 分享人 | 分享材料 |
+| :---: | :---: | :---: | :---: |
+| 2023.10.13 | 面壁人调研分享 | 艾AA | (文档链接🔗) |
+
+
+
+
+
+
+
 
 
 
