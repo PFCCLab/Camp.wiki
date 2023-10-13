@@ -36,9 +36,18 @@ Camp/
 #### 格式规范
 为了更好的阅读体验，我们为大家提供了书写文档时的参考范式，希望大家按照下面的模板创建并维护自己的技术资料💗
 
+**README**
+
+请在这里面介绍你的技术文档仓库，突出一下它的亮点和特色，方便读者快速了解和阅读📖～
+
 **设计文档**
 
-建议存放路径：./DesignDocs/
+建议存放路径：
+
+```
+./DesignDocs/
+```
+
 
 参考链接：[api_design_template.md](https://github.com/PaddlePaddle/community/blob/master/rfcs/APIs/api_design_template.md)
 
@@ -46,6 +55,20 @@ Camp/
 
 **代码阅读笔记**
 
-建议存放路径：./CodeReading/
+建议存放路径：
+
+```
+./CodeReading/
+```
+
+参考指南：[一起从代码层面熟悉 PIR —— PIR 源码阅读指南](https://github.com/PaddlePaddle/community/blob/f8999413f232159869f7ec28256ed6a6c5838ad5/pfcc/paddle-code-reading/IR_Dialect/first_step.md#%E4%B8%80%E8%B5%B7%E4%BB%8E%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E7%86%9F%E6%82%89-pir--pir-%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97)
+
+如果你对于代码阅读并不熟悉，或许可以在这个repo里面获得灵感🔮：
+
+https://github.com/PaddlePaddle/community/tree/f8999413f232159869f7ec28256ed6a6c5838ad5/pfcc/paddle-code-reading
+
+🌟 往期代码串讲活动材料戳这里 ➡️ [飞桨源码读书会](https://github.com/PaddlePaddle/community/tree/master/pfcc/paddle-code-reading)
+
+
 
 
