@@ -73,13 +73,15 @@ Camp/
 
 | 时间 | 分享主题 | 分享人 | 分享材料 |
 | :---: | :---: | :---: | :---: |
-| 2023.10.13 | 一起从代码层面熟悉 PIR —— PIR 源码阅读指南 | [DrRyanHuang](https://github.com/DrRyanHuang) | ([文档链接🔗](https://github.com/PaddlePaddle/community/blob/f8999413f232159869f7ec28256ed6a6c5838ad5/pfcc/paddle-code-reading/IR_Dialect/first_step.md#%E4%B8%80%E8%B5%B7%E4%BB%8E%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E7%86%9F%E6%82%89-pir--pir-%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97)) |
-
-
-
-
-
-
+| 2023.10.18 | 一起从代码层面熟悉 PIR —— PIR 源码阅读指南 | [DrRyanHuang](https://github.com/DrRyanHuang) | ([文档链接🔗](https://github.com/PaddlePaddle/community/blob/f8999413f232159869f7ec28256ed6a6c5838ad5/pfcc/paddle-code-reading/IR_Dialect/first_step.md#%E4%B8%80%E8%B5%B7%E4%BB%8E%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E7%86%9F%E6%82%89-pir--pir-%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97)) |
+| 2023.10.25 |   |   |   |
+| 2023.11.01 |   |   |   |
+| 2023.11.08 |   |   |   |
+| 2023.11.15 |   |   |   |
+| 2023.11.22 |   |   |   |
+| 2023.11.29 |   |   |   |
+| 2023.12.06 |   |   |   |
+| 2023.12.13 |   |   |   |
 
 
 
