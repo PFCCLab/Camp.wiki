@@ -87,7 +87,7 @@ Camp/
 
 1️⃣ 将待分享的内容（通常是 md 格式）以 PR 的形式提交到 [./Docs](https://github.com/PFCCLab/Camp/tree/main/Docs) 目录下你的个人文件夹中
 
-2️⃣ 带教导师审核串讲内容 📄，通过后 ✅，在我们指定的 issue（稍后附链接）下面回复报名信息，报名格式如下：
+2️⃣ 带教导师审核串讲内容 📄，通过后 ✅，在 https://github.com/PFCCLab/Camp/issues/14 下面回复报名信息，报名格式如下：
 ```
 【代码串讲报名】
 日期：xxx（2023.10.16）
